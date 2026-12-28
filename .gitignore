@@ -1,0 +1,22 @@
+# Private source footage and anything rendered from it: never commit.
+/videos/
+/exports/
+*.mpg
+*.mpeg
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.wmv
+*.mkv
+*.stitch
+
+# Build output
+/.build/
+/build/
+/.swiftpm/
+*.xcodeproj/
+DerivedData/
+
+.DS_Store
+Thumbs.db
