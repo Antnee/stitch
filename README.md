@@ -32,3 +32,10 @@ Repeated footage at a cut (up to 2 seconds) is detected and skipped. See `Source
     swift run stitch-cli render <folder> out.mp4 [hevc]
 
 `videos/` and all video files are ignored by git.
+
+## Licence
+
+[Apache 2.0](LICENSE). Use, change, share or sell it as you like, in open or closed projects.
+
+- **Credit:** if you distribute Stitch or something built from its code, the licence requires you to include the [NOTICE](NOTICE) text and keep the copyright notices. The notice links back to https://github.com/Antnee/stitch.
+- **Changes:** please send improvements back as a pull request. This is a request, not a condition. See [CONTRIBUTING.md](CONTRIBUTING.md).
